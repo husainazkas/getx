@@ -1,6 +1,5 @@
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 
 import '../../../get_core/get_core.dart';
 import '../../../get_instance/get_instance.dart';
@@ -38,8 +37,8 @@ class GetCupertinoApp extends StatelessWidget {
   final bool showSemanticsDebugger;
   final bool debugShowCheckedModeBanner;
   final Map<LogicalKeySet, Intent>? shortcuts;
-  final ThemeData? highContrastTheme;
-  final ThemeData? highContrastDarkTheme;
+  final CupertinoThemeData? highContrastTheme;
+  final CupertinoThemeData? highContrastDarkTheme;
   final Map<Type, Action<Intent>>? actions;
   final Function(Routing?)? routingCallback;
   final Transition? defaultTransition;
@@ -301,8 +300,8 @@ class GetCupertinoApp extends StatelessWidget {
               ? TextDirection.rtl
               : TextDirection.ltr),
       child: builder == null
-          ? (child ?? const Material())
-          : builder!(context, child ?? const Material()),
+          ? (child ?? const SizedBox.shrink())
+          : builder!(context, child ?? const SizedBox.shrink()),
     );
   }
 
