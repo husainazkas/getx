@@ -10,7 +10,7 @@ class HomeView extends GetView<HomeController> {
     return GetRouterOutlet.builder(
       builder: (context, delegate, currentRoute) {
         //This router outlet handles the appbar and the bottom navigation bar
-        final currentLocation = currentRoute?.location;
+        final currentLocation = currentRoute?.locationString;
         var currentIndex = 0;
         if (currentLocation?.startsWith(Routes.PRODUCTS) == true) {
           currentIndex = 2;

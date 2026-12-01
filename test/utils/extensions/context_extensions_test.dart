@@ -59,7 +59,7 @@ void main() {
     expect(width, context.width);
     var showNavbar = (width > 800);
     expect(showNavbar, context.showNavbar);
-    var textScaleFactor = mediaQuery.textScaleFactor;
-    expect(textScaleFactor, context.textScaleFactor);
+    var textScaler = mediaQuery.textScaler;
+    expect(textScaler, context.textScale);
   });
 }

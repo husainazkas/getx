@@ -11,7 +11,7 @@ class EnsureAuthMiddleware extends GetMiddleware {
     // await Future.delayed(Duration(milliseconds: 500));
 
     if (!AuthService.to.isLoggedInValue) {
-      final newRoute = Routes.LOGIN_THEN(route.location!);
+      final newRoute = Routes.LOGIN_THEN(route.locationString);
       return GetNavConfig.fromRoute(newRoute);
     }
     return await super.redirectDelegate(route);

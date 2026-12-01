@@ -10,7 +10,7 @@ class RootView extends GetView<RootController> {
   Widget build(BuildContext context) {
     return GetRouterOutlet.builder(
       builder: (context, delegate, current) {
-        final title = current?.location;
+        final title = current?.locationString;
         return Scaffold(
           drawer: DrawerWidget(),
           appBar: AppBar(
