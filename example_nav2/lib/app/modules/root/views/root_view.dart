@@ -6,6 +6,8 @@ import '../controllers/root_controller.dart';
 import 'drawer.dart';
 
 class RootView extends GetView<RootController> {
+  const RootView({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return GetRouterOutlet.builder(

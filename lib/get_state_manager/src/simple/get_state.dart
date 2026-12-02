@@ -67,7 +67,7 @@ class GetBuilder<T extends GetxController> extends StatefulWidget {
   final T? init;
 
   const GetBuilder({
-    Key? key,
+    super.key,
     this.init,
     this.global = true,
     required this.builder,
@@ -80,7 +80,7 @@ class GetBuilder<T extends GetxController> extends StatefulWidget {
     this.id,
     this.didChangeDependencies,
     this.didUpdateWidget,
-  }) : super(key: key);
+  });
 
   // static T of<T extends GetxController>(
   //   BuildContext context, {

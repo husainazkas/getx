@@ -119,7 +119,7 @@ extension ReactiveT<T> on T {
 typedef Condition = bool Function();
 
 abstract class GetNotifier<T> extends Value<T> with GetLifeCycleBase {
-  GetNotifier(T initial) : super(initial) {
+  GetNotifier(super.initial){
     $configureLifeCycle();
   }
 

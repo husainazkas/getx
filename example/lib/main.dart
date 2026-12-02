@@ -29,7 +29,7 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
-  MyApp({Key? key}) : super(key: key);
+  const MyApp({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -55,6 +55,8 @@ class MyApp extends StatelessWidget {
 }
 
 class First extends StatelessWidget {
+  const First({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -84,7 +86,7 @@ class First extends StatelessWidget {
         ),
       ),
       body: Center(
-        child: Container(
+        child: SizedBox(
           height: 300,
           width: 300,
           child: ElevatedButton(
@@ -100,6 +102,8 @@ class First extends StatelessWidget {
 }
 
 class Second extends StatelessWidget {
+  const Second({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return PopScope(
@@ -115,7 +119,7 @@ class Second extends StatelessWidget {
           title: Text('page two ${Get.parameters["id"]}'),
         ),
         body: Center(
-          child: Container(
+          child: SizedBox(
             height: 300,
             width: 300,
             child: ElevatedButton(
@@ -132,6 +136,8 @@ class Second extends StatelessWidget {
 }
 
 class Third extends StatelessWidget {
+  const Third({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -140,7 +146,7 @@ class Third extends StatelessWidget {
         title: Text('page three'),
       ),
       body: Center(
-        child: Container(
+        child: SizedBox(
           height: 300,
           width: 300,
           child: ElevatedButton(

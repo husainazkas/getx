@@ -418,16 +418,14 @@ class GetDelegate extends RouterDelegate<GetNavConfig>
 
 class GetNavigator extends Navigator {
   GetNavigator({
-    GlobalKey<NavigatorState>? key,
+    GlobalKey<NavigatorState>? super.key,
     bool Function(Route<dynamic>, dynamic)? onPopPage,
-    required List<Page> pages,
+    required super.pages,
     List<NavigatorObserver>? observers,
-    bool reportsRouteUpdateToEngine = false,
+    super.reportsRouteUpdateToEngine,
     TransitionDelegate? transitionDelegate,
   }) : super(
           //keys should be optional
-          key: key,
-          // ignore: deprecated_member_use
           onPopPage: onPopPage ??
               (route, result) {
                 final didPop = route.didPop(result);
@@ -436,8 +434,6 @@ class GetNavigator extends Navigator {
                 }
                 return true;
               },
-          reportsRouteUpdateToEngine: reportsRouteUpdateToEngine,
-          pages: pages,
           observers: [
             // GetObserver(),
             if (observers != null) ...observers,

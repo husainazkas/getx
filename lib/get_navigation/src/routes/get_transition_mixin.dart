@@ -119,12 +119,12 @@ class CupertinoBackGestureDetector<T> extends StatefulWidget {
   final ValueGetter<CupertinoBackGestureController<T>> onStartPopGesture;
 
   const CupertinoBackGestureDetector({
-    Key? key,
+    super.key,
     required this.enabledCallback,
     required this.onStartPopGesture,
     required this.child,
     required this.gestureWidth,
-  }) : super(key: key);
+  });
 
   @override
   CupertinoBackGestureDetectorState<T> createState() =>

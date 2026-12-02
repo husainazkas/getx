@@ -13,7 +13,7 @@ typedef WidgetCallback = Widget Function();
 /// - [Obx]
 /// - [ObxValue]
 abstract class ObxWidget extends StatefulWidget {
-  const ObxWidget({Key? key}) : super(key: key);
+  const ObxWidget({super.key});
 
   @override
   void debugFillProperties(DiagnosticPropertiesBuilder properties) {
@@ -66,7 +66,7 @@ class ObxState extends State<ObxWidget> {
 class Obx extends ObxWidget {
   final WidgetCallback builder;
 
-  const Obx(this.builder, {Key? key}) : super(key: key);
+  const Obx(this.builder, {super.key});
 
   @override
   Widget build() => builder();
@@ -87,7 +87,7 @@ class ObxValue<T extends RxInterface> extends ObxWidget {
   final Widget Function(T) builder;
   final T data;
 
-  const ObxValue(this.builder, this.data, {Key? key}) : super(key: key);
+  const ObxValue(this.builder, this.data, {super.key});
 
   @override
   Widget build() => builder(data);

@@ -26,11 +26,9 @@ class GetNavConfig extends RouteInformation {
   GetNavConfig({
     required this.currentTreeBranch,
     required String? location,
-    required Object? state,
+    required super.state,
   }) : super(
           uri: Uri.parse(location ?? '/'),
-          // location: location,
-          state: state,
         );
 
   String get locationString {

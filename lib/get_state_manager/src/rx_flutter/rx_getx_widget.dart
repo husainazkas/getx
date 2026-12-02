@@ -27,7 +27,7 @@ class GetX<T extends DisposableInterface> extends StatefulWidget {
   final String? tag;
 
   const GetX({
-    Key? key,
+    super.key,
     this.tag,
     required this.builder,
     this.global = true,
@@ -40,7 +40,7 @@ class GetX<T extends DisposableInterface> extends StatefulWidget {
     this.didUpdateWidget,
     this.init,
     // this.streamController
-  }) : super(key: key);
+  });
 
   @override
   void debugFillProperties(DiagnosticPropertiesBuilder properties) {

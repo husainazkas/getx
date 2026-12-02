@@ -53,7 +53,7 @@ class Controller extends GetxController {}
 class Controller2 extends GetxController {}
 
 class First extends StatelessWidget {
-  const First({Key? key}) : super(key: key);
+  const First({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -65,7 +65,7 @@ class First extends StatelessWidget {
 }
 
 class Second extends StatelessWidget {
-  const Second({Key? key}) : super(key: key);
+  const Second({super.key});
 
   @override
   Widget build(BuildContext context) {
